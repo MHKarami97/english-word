@@ -47,12 +47,12 @@ Everything noticed while working on the decks, so it can be handled later. Add n
 
 ### Old Book 5: the "biography" image was empty
 - **Found:** 2026-10-17. `data/old-books/book5/images/28063.jpg` (note `biography`, GUID `f..]!T6qT%`) was 38,738 bytes of zeros since the first dataset commit, so the card had no picture in every published Old Book 5 (AnkiWeb, GitHub v1.0.0–v1.2.0).
-- **Fixed:** 2026-10-17 — restored from the author's Anki profile (`collection.media/28063-30103528147b49a8298c486287c1353b73ecfffd.jpg`, SHA-1 verified; a 300×300 JPEG). The next build picks it up through `fix_deck.py`'s media update (the note is marked newer) and converts it to WebP.
+- **Fixed:** 2026-10-17 - restored from the author's Anki profile (`collection.media/28063-30103528147b49a8298c486287c1353b73ecfffd.jpg`, SHA-1 verified; a 300×300 JPEG). The next build picks it up through `fix_deck.py`'s media update (the note is marked newer) and converts it to WebP.
 - **Ships with:** the next Old Books release (re-share Book 5 on AnkiWeb).
 
 ### 2nd Edition: one oversized image
 - **Found:** 2026-10-17. `Brill_windmill_April_2017.jpg` (3832×2899 px, 5.0 MB, ≈9% of all 2nd Edition image data) on the note `mill` (GUID `fbb=[HIzxN`).
-- **Fixed:** 2026-10-17 — `compress_media.py --max-image-side` (workflow input `max_image_side`, default 700 px) scales such images down, keeping aspect ratio and format. Tested: the windmill becomes 28 KB and the 2nd Edition package 217.2 → 212.3 MB. The 2nd Edition standard is 390×260 px; nine wide images (up to 650×260) share the standard height and are left as they are.
+- **Fixed:** 2026-10-17 - `compress_media.py --max-image-side` (workflow input `max_image_side`, default 700 px) scales such images down, keeping aspect ratio and format. Tested: the windmill becomes 28 KB and the 2nd Edition package 217.2 → 212.3 MB. The 2nd Edition standard is 390×260 px; nine wide images (up to 650×260) share the standard height and are left as they are.
 - **Ships with:** the next 2nd Edition release (`release_second_edition`).
 
 ## Notes (not bugs)
@@ -64,7 +64,7 @@ Everything noticed while working on the decks, so it can be handled later. Add n
 
 ## Resolved
 
-- **2026-10-16 — Hints, translations and typos** (PR #2, #3, releases v2.1.0 / v1.1.0).
-- **2026-10-16 — Damaged media read in the local 2nd Edition package** turned out to be read errors on the local PC, not a damaged file; the GitHub/AnkiWeb copies are intact.
-- **2026-10-17 — Old Books download size** reduced by ~42% (mono 32 kbps audio, WebP images), release v1.2.0 (PR #6, #7, #8, #9).
-- **2026-10-17 — Corrected Book 4 media** (`26936`, `27065`, `27146` audio, `27117` image) included since v1.1.0.
+- **2026-10-16 - Hints, translations and typos** (PR #2, #3, releases v2.1.0 / v1.1.0).
+- **2026-10-16 - Damaged media read in the local 2nd Edition package** turned out to be read errors on the local PC, not a damaged file; the GitHub/AnkiWeb copies are intact.
+- **2026-10-17 - Old Books download size** reduced by ~42% (mono 32 kbps audio, WebP images), release v1.2.0 (PR #6, #7, #8, #9).
+- **2026-10-17 - Corrected Book 4 media** (`26936`, `27065`, `27146` audio, `27117` image) included since v1.1.0.

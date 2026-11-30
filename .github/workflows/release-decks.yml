@@ -14,7 +14,7 @@ on:
       old_books_title:
         description: "Release title for the Old Books decks"
         required: true
-        default: "4000 EEW (Old Books) — smaller download"
+        default: "4000 EEW (Old Books) - smaller download"
       second_edition_tag:
         description: "Release tag for the 2nd Edition deck (only used when it is released too)"
         required: true
@@ -22,7 +22,7 @@ on:
       second_edition_title:
         description: "Release title for the 2nd Edition deck"
         required: true
-        default: "4000 EEW (2nd Edition) — smaller download"
+        default: "4000 EEW (2nd Edition) - smaller download"
       old_books_audio_kbps:
         description: "Old Books: mono MP3 bitrate (empty = keep audio)"
         default: "32"
